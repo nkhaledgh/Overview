@@ -8,6 +8,8 @@ Darb AI Assistant is a bilingual (Arabic and English) AI-powered customer servic
 The assistant uses Retrieval-Augmented Generation (RAG) to provide answers based on official Darb policies.
 
 2. Project Workflow
+
+   
 Load active Darb policies P01–P05, P12, and P13.
 Exclude superseded policy P31.
 Split documents into individual sections.
@@ -17,8 +19,8 @@ Retrieve relevant sections using semantic search.
 Generate answers using Groq and cite policy sources.
 Use Python to calculate refund eligibility and control ticket creation.
 
-3. Technologies Used
-Technology	Purpose
+4. Technologies Used
+
 Python	Business logic
 LangChain	RAG and agent development
 Groq (GPT-OSS 120B)	Language generation
@@ -28,6 +30,8 @@ Pydantic	Structured output validation
 Google Colab	Development environment
 
 4. Setup and Execution
+
+   
 Open the project notebook in Google Colab.
 Install the required Python dependencies.
 Configure the Groq API key using Colab Secrets.
@@ -36,7 +40,9 @@ Initialize the embedding model and ChromaDB.
 Run the RAG pipeline and conversational agent.
 Test the assistant with Arabic and English questions.
 
-5. Evaluation Results
+6. Evaluation Results
+
+   
 Metric	k = 2	k = 4
 Answer correctness	30%	30%
 Behavior accuracy	30%	30%
@@ -47,13 +53,17 @@ Evaluation errors	0	0
 The results show that further improvements are needed in retrieval accuracy, response quality, and agent behavior.
 
 6. Limitations
+
+   
 Retrieval may return partially relevant documents.
 Arabic and English retrieval accuracy needs improvement.
 Groq API usage is subject to rate limits.
 Live trip information depends on official service integration.
 Conversational memory requires further development.
 
-7. Future Improvements
+8. Future Improvements
+
+   
 Improve multilingual retrieval accuracy.
 Optimize document chunking and semantic search.
 Improve agent tool selection and response quality.
@@ -61,9 +71,10 @@ Expand official Darb API integration.
 Improve evaluation performance.
 Add persistent conversational memory.
 
-8. Conclusion
+9. Conclusion
+    
 Darb AI Assistant combines Generative AI, RAG, multilingual embeddings, and Python-based business logic to provide bilingual transportation support. It aims to deliver accurate, policy-based answers while ensuring that refund decisions and ticket creation remain controlled by Python.
 
 
 This project was developed as part of the Developing Generative AI Solutions (AE-203) training program at
-SDAIA Academy.
+[SDAIA Academy](https://github.com/SDAIAAcademy).
